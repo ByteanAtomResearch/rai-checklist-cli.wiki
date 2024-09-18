@@ -16,7 +16,7 @@ It complements the Byte and Atom AI Risk Assessment service - Visit [Byte an Ato
 - Easily integrate into existing projects or CI/CD pipelines.
 - Customizable checklist sections
 - Validation of ethical and technical aspects in CI/CD pipelines using YAML or JSON checklists.
-- **[CI/CD Integration Example](./github/workflows/ai-responsibility-check.yml):** Added GitHub Actions template to automate responsible AI checks.
+- **[CI/CD Integration Example](https://github.com/ByteanAtomResearch/rai-checklist-cli/blob/1bf77da0f481becf123f24db82de9ffc2f89be4d/.github/workflows/ai-responsibility-check.yml):** Added GitHub Actions template to automate responsible AI checks.
 
 ## Installation
 
