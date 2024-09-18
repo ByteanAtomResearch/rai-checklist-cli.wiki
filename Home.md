@@ -1,4 +1,4 @@
-# Welcome to the rai-checklist-cli wiki!
+# Welcome to the `rai-checklist-cli` wiki!
 
 RAI Checklist is a command-line tool to easily add customizable responsible AI checklists to data science, Generative AI, or traditional machine learning projects. This tool helps ensure that AI projects adhere to ethical guidelines and best practices throughout their lifecycle. 
 
