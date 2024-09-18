@@ -12,14 +12,11 @@ It complements the Byte and Atom AI Risk Assessment service - Visit [Byte an Ato
 
 - Generate customizable AI responsibility checklists
 - Support for various output formats: Markdown (`.md`), YAML (`.yaml`), JSON (`.json`).
+- **Support for YAML and JSON:** You can now generate checklists in YAML and JSON formats, making it easy to integrate into CI/CD pipelines. 
 - Easily integrate into existing projects or CI/CD pipelines.
 - Customizable checklist sections
 - Validation of ethical and technical aspects in CI/CD pipelines using YAML or JSON checklists.
-
-## New Features Added:
-
-- **Support for YAML and JSON:** You can now generate checklists in YAML and JSON formats, making it easy to integrate into CI/CD pipelines.
-- **CI/CD Integration Example:** Added GitHub Actions template to automate responsible AI checks.
+- **[CI/CD Integration Example](.github/workflows/ai-responsibility-check.yml):** Added GitHub Actions template to automate responsible AI checks.
 
 ## Installation
 
